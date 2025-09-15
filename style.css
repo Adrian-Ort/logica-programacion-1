@@ -1,0 +1,34 @@
+body {
+    background: #f6f8fa;
+    font-family: Arial, sans-serif;
+}
+
+.contenedor {
+    max-width: 400px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 24px 32px;
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+#resultado {
+    padding-left: 0;
+    list-style: none;
+    margin-top: 20px;
+}
+
+#resultado li {
+    background: #e3eafc;
+    margin: 8px 0;
+    padding: 10px 16px;
+    border-radius: 6px;
+    color: #2a3a5e;
+    font-size: 1.05em;
+}
